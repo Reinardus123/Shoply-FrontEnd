@@ -31,10 +31,6 @@ function login(){
             );
 
             navigate("/");
-            // console.log(response.data);
-
-        // alert("Login Success");
-        // toast.success("Login Success");
         Swal.fire({
             icon: "success",
             title: "Login Success",
