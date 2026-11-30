@@ -21,7 +21,7 @@ import AdminLayout from "./components/Admin/AdminLayout.jsx";
 import ProfileContent from "./pages/ProfileContent.jsx";
 import CreateProduct from "./components/Admin/Product/CreateProduct.jsx";
 import AllProduct from "./components/Admin/AllProduct/AllProduct.jsx";
-import AdminProtectedRoute from "./adminProtectedRoute.jsx";
+import AdminProtectedRoute from "./AdminProtectedRoute.jsx";
 function App() {
   useEffect(() => {
     const token = localStorage.getItem("token");
