@@ -6,7 +6,7 @@ function AdminProtectedRoute({children}){
     const token = localStorage.getItem("token");
 
     if(!token){
-        return <Naviagte to="/login" replace />;
+        return <Navigate to="/login" replace />;
     }
 
     try{
